@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 460" width="320" height="460"><defs>
+ <linearGradient id="silver"><stop stop-color="#111b24"/><stop offset=".16" stop-color="#87979e"/><stop offset=".29" stop-color="#f8ffff"/><stop offset=".4" stop-color="#a8b7bd"/><stop offset=".56" stop-color="#25363f"/><stop offset=".73" stop-color="#f3f7f6"/><stop offset=".84" stop-color="#77858d"/><stop offset="1" stop-color="#243039"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#563619"/><stop offset=".16" stop-color="#e7b84f"/><stop offset=".31" stop-color="#fff2ab"/><stop offset=".45" stop-color="#bb822b"/><stop offset=".6" stop-color="#76501b"/><stop offset=".78" stop-color="#f8da7c"/><stop offset="1" stop-color="#85501a"/></linearGradient>
+ <linearGradient id="dark" x2="0.7" y2="1"><stop stop-color="#44515b"/><stop offset=".25" stop-color="#131d26"/><stop offset=".55" stop-color="#0b1015"/><stop offset=".8" stop-color="#29343c"/><stop offset="1" stop-color="#080b10"/></linearGradient>
+ <radialGradient id="ball" cx=".32" cy=".25" r=".76"><stop stop-color="#fff8c3"/><stop offset=".22" stop-color="#ead06a"/><stop offset=".5" stop-color="#c59938"/><stop offset=".7" stop-color="#685020"/><stop offset=".87" stop-color="#e7bc53"/><stop offset="1" stop-color="#63471e"/></radialGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#d3f5f5" stop-opacity=".85"/><stop offset=".4" stop-color="#79b9bd" stop-opacity=".38"/><stop offset=".8" stop-color="#d9fafa" stop-opacity=".65"/><stop offset="1" stop-color="#659ea8" stop-opacity=".6"/></linearGradient>
+ <filter id="texture"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" seed="7" result="grain"/><feColorMatrix in="grain" type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".13"/></feComponentTransfer><feComposite in2="SourceAlpha" operator="in"/><feBlend in="SourceGraphic" mode="soft-light"/></filter>
+ </defs><g filter="url(#texture)" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M90 48Q160 21 230 48L189 202Q173 254 184 288L216 407Q160 434 104 407L136 288Q147 254 131 202Z" fill="url(#silver)" stroke="#667780" stroke-width="2"/>
+ <path d="M96 49Q158 26 225 49Q160 74 96 49" fill="#b7c7cd" stroke="#f5ffff" stroke-width="2"/>
+ <path d="M104 52Q159 34 216 51Q161 66 104 52" fill="#34464f"/>
+ <path d="M109 67L146 215Q157 260 148 290L119 400M197 68L169 214Q155 260 165 293L194 406" fill="none" stroke="#faffff" stroke-opacity=".7" stroke-width="3"/>
+ <path d="M109 407Q158 424 211 407L216 420Q160 439 104 420Z" fill="url(#silver)" stroke="#6c7d87"/>
+ <path d="M130 237Q161 249 188 237L185 267Q161 278 136 267Z" fill="#7c929b"/>
+ <g stroke-width="7"><path d="M140 246L141 267" stroke="#d95a62"/><path d="M149 248L150 269" stroke="#79b992"/><path d="M159 250V271" stroke="#e7b960"/><path d="M169 249L168 270" stroke="#7c9bcd"/><path d="M179 247L177 267" stroke="#b979a7"/></g>
+ <path d="M150 116Q160 102 172 116Q180 140 162 160Q143 141 150 116Z" fill="none" stroke="#5f6e78" stroke-width="4"/>
+ <path d="M155 120Q161 110 167 120Q173 140 162 150Q150 139 155 120Z" fill="none" stroke="#f4f9f8" stroke-width="1.5"/>
+ <g fill="#41515d" text-anchor="middle" font-family="sans-serif"><text x="161" y="181" font-size="11" font-weight="700">EURO</text><text x="161" y="198" font-size="5.5">PLAYER OF THE TOURNAMENT</text></g>
+ <g stroke="#d3dfe1" opacity=".36" fill="none" stroke-width=".7"><path d="M111 85L140 192M115 85L145 194M189 292L210 395M184 292L204 396"/></g>
+</g></svg>
